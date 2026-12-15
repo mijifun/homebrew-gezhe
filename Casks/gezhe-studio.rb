@@ -12,6 +12,8 @@ cask "gezhe-studio" do
   # The app updates itself; `brew upgrade` leaves it alone.
   auto_updates true
 
+  # Not notarized (no Apple Developer ID): the first launch needs the one-time "Open Anyway"
+  # in System Settings > Privacy & Security, like the .dmg from the site.
   app "GezheStudio.app"
 
   depends_on arch: :arm64
