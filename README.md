@@ -5,12 +5,12 @@
 ## Install
 
 ```sh
-brew install --cask --no-quarantine mijifun/gezhe/gezhe-studio
+brew install --cask mijifun/gezhe/gezhe-studio
 ```
 
 Homebrew adds the tap by itself. The app updates itself from inside the app, so `brew upgrade` leaves it alone. The cask pins the SHA-256 of the installer.
 
-`--no-quarantine` is optional. The app is not signed with an Apple Developer ID certificate, so with the usual download flag macOS shows "Apple could not verify…" the first time it is opened, to be allowed once from System Settings > Privacy & Security. Without the flag, in other words, it behaves like the `.dmg` from the download page.
+The app is not notarized by Apple. The first time it is opened, macOS shows "Apple could not verify…": dismiss that, then allow the app once under System Settings > Privacy & Security > Open Anyway. This is the same as with the `.dmg` from the [download page](https://gezhe.fun/download), which also lists ways to install without this step.
 
 ## Updating
 
@@ -18,10 +18,12 @@ Homebrew adds the tap by itself. The app updates itself from inside the app, so 
 
 ---
 
-[GezheStudio](https://gezhe.fun/) 是 Gezhe.fun 的桌面客户端。本仓库是它的 Homebrew tap，面向 Apple Silicon 的 macOS：
+[GezheStudio](https://gezhe.fun/) 是 Gezhe.fun 的桌面客户端，本仓库是它的 Homebrew tap，面向 Apple Silicon 的 macOS：
 
 ```sh
-brew install --cask --no-quarantine mijifun/gezhe/gezhe-studio
+brew install --cask mijifun/gezhe/gezhe-studio
 ```
 
-`--no-quarantine` 可省略：省略后首次打开会和下载页的 `.dmg` 一样，需要在「系统设置 → 隐私与安全性」里放行一次。cask 由 Gezhe.fun 的发版流水线随每个新版本自动更新，不需要提 PR 改版本号。
+应用没有经过 Apple 公证：首次打开时 macOS 会提示「无法验证」，关掉提示后到「系统设置 → 隐私与安全性」点「仍要打开」即可，和下载页的 `.dmg` 一样。
+
+cask 由 Gezhe.fun 的发版流水线随每个新版本自动更新，不需要提 PR 改版本号。
