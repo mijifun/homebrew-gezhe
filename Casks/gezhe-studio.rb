@@ -1,8 +1,8 @@
 cask "gezhe-studio" do
   arch arm: "aarch64"
 
-  version "0.0.29"
-  sha256 arm: "c6473cabd41f17c1f30fd5ea3194b67cef8828dbbb80bb953c15231483b4d293"
+  version "0.0.30"
+  sha256 arm: "31003b18d0ac6a4a51b3d827037d71bda374262585e7b2b2f15e505f06ffb919"
 
   url "https://releases.gezhe.fun/releases/download/v#{version}/GezheStudio_#{version}_#{arch}.dmg"
   name "GezheStudio"
@@ -17,5 +17,5 @@ cask "gezhe-studio" do
   app "GezheStudio.app"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :big_sur"
+  depends_on macos: ">= :ventura"
 end
