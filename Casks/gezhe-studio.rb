@@ -1,8 +1,8 @@
 cask "gezhe-studio" do
   arch arm: "aarch64"
 
-  version "0.0.30"
-  sha256 arm: "31003b18d0ac6a4a51b3d827037d71bda374262585e7b2b2f15e505f06ffb919"
+  version "0.0.31"
+  sha256 arm: "bb99628af84ec2e8a342a4752afc4956cf37ebb51f8885c8dd17574dc5c531d0"
 
   url "https://releases.gezhe.fun/releases/download/v#{version}/GezheStudio_#{version}_#{arch}.dmg"
   name "GezheStudio"
